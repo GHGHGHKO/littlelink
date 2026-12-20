@@ -440,6 +440,13 @@
 	--button-background:#FF4500;
 }
 
+/* Runmarket */
+.button-runmarket {
+	--button-text:#17212c;
+	--button-background:#ff941a;
+	--button-border:1px solid #9a4a00;
+}
+
 /* Shop */
 .button-shop {
 	--button-text:#ffffff;
