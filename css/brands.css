@@ -442,9 +442,9 @@
 
 /* Runmarket */
 .button-runmarket {
-	--button-text:#17212c;
-	--button-background:#ff941a;
-	--button-border:1px solid #9a4a00;
+	--button-text:#ffffff;
+	--button-background:#24334d;
+	--button-border:1px solid #64748b;
 }
 
 /* Shop */
